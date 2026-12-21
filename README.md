@@ -44,9 +44,9 @@ Aplikasi web perpustakaan digital personal untuk membantu pembaca mandiri dan pe
 ## Screenshot dan demo
 
 ![Tampilan utama aplikasi](docs/screenshot.png)
-[Demo online](URL-DEPLOY)
-[Slide deck proyek](URL-ATAU-PATH-SLIDE)
-[Rekaman presentasi](URL-JAM)
+- [Demo online](https://digital-library-omega-eosin.vercel.app/)
+- [Slide deck proyek](URL-ATAU-PATH-SLIDE)
+- [Rekaman presentasi](URL-JAM)
 
 ## Dokumen
 
