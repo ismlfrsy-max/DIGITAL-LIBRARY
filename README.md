@@ -50,8 +50,8 @@ Aplikasi web perpustakaan digital personal untuk membantu pembaca mandiri dan pe
 
 ## Dokumen
 
-- [Rancangan proyek](DESIGN.md)
-- [Catatan penggunaan AI](AI-LOG.md)
+- [Rancangan proyek](https://github.com/ismlfrsy-max/DIGITAL-LIBRARY/blob/main/DESIGN.md)
+- [Catatan penggunaan AI](https://github.com/ismlfrsy-max/DIGITAL-LIBRARY/blob/main/AI-LOG.md)
 
 ## Self-assessment
 
