@@ -1,0 +1,7 @@
+# Catatan Penggunaan AI
+
+| Tahap | Prompt yang saya pakai | Hasil / masalah | Perubahan saya | Cara saya menguji |
+| --- | --- | --- | --- | --- |
+| 1. Penyusunan halaman & alur aplikasi | Meminta pembuatan halaman aplikasi (`AboutPage.jsx`, `App.jsx`, `main.jsx`) dan alur fitur Segesta Library | Kode halaman dan routing terbentuk, namun perlu disesuaikan dengan struktur folder proyek lokal (`digital-library`) dan aturan tugas | Menyimpan file ke folder proyek di `digital-library` dan mengecek urutan impor | Menjalankan `npm run dev` dan `npm run build` di terminal VS Code |
+| 2. Penjelasan alur setelah web jadi & deploy | Menanyakan sisa langkah setelah web jadi, cara mengonlinekan web, dan penggunaan Jam.dev | Mendapat gambaran alur build, deploy ke Vercel/Netlify, pembuatan slide, dan perekaman layar dengan Jam.dev | Menyiapkan rencana pengujian, file `vercel.json` saat deploy, serta kerangka slide presentasi | Mengecek output `npm run build` dan menyiapkan langkah uji di browser |
+| 3. Penyesuaian dokumen sesuai template tugas | Meminta pembaruan `README.md`, `DESIGN.md`, dan `AI-LOG.md` agar sesuai template dan checklist self-assessment | Dokumen awal belum memuat seluruh bagian/checklist wajib sesuai panduan tugas | Melengkapi placeholder link demo/slide/Jam.dev, screenshot, serta daftar self-assessment untuk diisi setelah pengujian | Membuka setiap file `.md` dan mencocokkannya dengan daftar tugas serta hasil uji browser |
